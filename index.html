@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>麺Earth｜マイクラ統合版 地球1/2000の国家運営サーバー</title>
-<meta name="description" content="麺Earthは、実際の地球を1/2000で再現したMinecraft統合版（Bedrock）の国家運営サーバー。建国・領土・外交・戦争・経済を楽しめます。スマホ・Windows・Switch・PS・Xboxから参加できます。">
+<title>麺Earth（Earth鯖）｜マイクラ統合版 地球1/2000の国家運営サーバー</title>
+<meta name="description" content="麺Earth（めんあーす・Earth鯖）は、実際の地球を1/2000で再現したマイクラ統合版（Bedrock）の国家運営サーバー。建国・領土・外交・戦争・経済を楽しめます。スマホ・Windows・Switch・PS・Xboxから参加可能。アドレス men-earth.xgames.jp／ポート 19132。">
+<meta name="keywords" content="麺Earth,めんあーす,Earth鯖,マイクラ,マインクラフト,統合版,Bedrock,サーバー,地球,国家運営,1/2000">
 <link rel="canonical" href="https://ramentarou1126.github.io/home/">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a2b41" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#071f30" media="(prefers-color-scheme: dark)">
@@ -24,7 +26,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://ramentarou1126.github.io/home/">
 <meta property="og:title" content="麺Earth｜地球1/2000の国家運営サーバー">
-<meta property="og:description" content="実際の地球を1/2000で再現したワールドで、国をつくり、領土を広げ、外交と経済で世界を動かす。統合版専用・シーズン4稼働中。">
+<meta property="og:description" content="実際の地球を1/2000で再現したワールドで、国をつくり、領土を広げ、外交と経済で世界を動かす。統合版専用・シーズン5稼働中。">
 <meta property="og:image" content="https://ramentarou1126.github.io/home/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -33,7 +35,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@mcmenearth">
 <meta name="twitter:title" content="麺Earth｜地球1/2000の国家運営サーバー">
-<meta name="twitter:description" content="実際の地球を1/2000で再現したワールドで、国をつくり、領土を広げ、外交と経済で世界を動かす。統合版専用・シーズン4稼働中。">
+<meta name="twitter:description" content="実際の地球を1/2000で再現したワールドで、国をつくり、領土を広げ、外交と経済で世界を動かす。統合版専用・シーズン5稼働中。">
 <meta name="twitter:image" content="https://ramentarou1126.github.io/home/og-image.png">
 
 <!-- 検索結果にサイト名「麺Earth」とロゴを出すための情報 -->
@@ -41,6 +43,37 @@
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "GameServer",
+   "@id": "https://ramentarou1126.github.io/home/#server",
+   "name": "麺Earth",
+   "alternateName": ["めんあーす", "Earth鯖", "menearth"],
+   "description": "実際の地球を1/2000で再現したマイクラ統合版（Bedrock）の国家運営サーバー",
+   "game": "Minecraft Bedrock Edition",
+   "address": "men-earth.xgames.jp:19132",
+   "url": "https://ramentarou1126.github.io/home/"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://ramentarou1126.github.io/home/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "麺Earthとはどんなサーバーですか？",
+     "acceptedAnswer": { "@type": "Answer", "text": "実際の地球を1/2000で再現したマインクラフト統合版（Bedrock）のサーバーです。国をつくって領土を広げ、外交・戦争・経済を楽しめます。" }
+    },
+    {
+     "@type": "Question",
+     "name": "サーバーアドレスとポートは？",
+     "acceptedAnswer": { "@type": "Answer", "text": "アドレスは men-earth.xgames.jp、ポートは 19132 です。" }
+    },
+    {
+     "@type": "Question",
+     "name": "スマホ・PC・Switch・PS・Xboxから参加できますか？",
+     "acceptedAnswer": { "@type": "Answer", "text": "統合版（Windows・スマホ・Switch・PS・Xbox）から参加できます。Java版からは参加できません。ゲーム機からの手順は公式の参加方法動画をご覧ください。" }
+    }
+   ]
+  },
   {
    "@type": "WebSite",
    "@id": "https://ramentarou1126.github.io/home/#website",
@@ -260,7 +293,7 @@ section.block { padding-block: clamp(48px, 8vw, 88px); border-bottom: 1px solid 
 .tl-ticks { position: relative; height: 26px; }
 .tl-tick { position: absolute; top: 0; font-size: 0.6875rem; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; border-left: 1px solid var(--rule); padding-left: 4px; height: 22px; }
 
-.seasons { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.seasons { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
 .season { border: 1px solid var(--rule); border-radius: 10px; padding: 16px; background: var(--surface); display: grid; gap: 8px; align-content: start; }
 .season.current { border-color: var(--land); box-shadow: inset 0 3px 0 var(--land); }
 .season h3 { font-family: var(--f-display); font-weight: 400; font-size: var(--s2); display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
@@ -343,6 +376,11 @@ footer .wrap { display: grid; gap: 18px; }
 .links a:hover { border-color: var(--ink-2); }
 .fine { max-width: 60em; }
 
+/* ---------- よくある質問 ---------- */
+.faq { margin: 0; display: grid; gap: 4px; max-width: 46em; }
+.faq dt { font-weight: 700; margin-top: 18px; }
+.faq dd { margin: 4px 0 0; color: var(--ink-2); }
+
 /* ---------- レスポンシブ ---------- */
 @media (max-width: 900px) {
   .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -368,11 +406,13 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
   <div class="wrap">
     <a class="brand" href="#top">麺Earth</a>
     <ul>
+      <li><a href="#about">麺Earthとは</a></li>
       <li><a href="#play">遊べること</a></li>
       <li><a href="#join">参加方法</a></li>
       <li><a href="#history">歴史</a></li>
       <li><a href="#rules">ルール</a></li>
       <li><a href="#team">運営</a></li>
+      <li><a href="#faq">よくある質問</a></li>
       <li><a href="#sites">関連サイト</a></li>
     </ul>
   </div>
@@ -384,8 +424,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
       <div>
         <p class="eyebrow">MINECRAFT 統合版 ／ 国家運営サーバー</p>
         <h1><span class="men">麺</span>Earth</h1>
-        <p class="lead">実際の地球を1/2000で再現したワールドで、国をつくり、領土を広げ、外交と経済で世界を動かす。</p>
-        <p class="status"><span class="dot" aria-hidden="true"></span>シーズン4 稼働中 ・ 2026/08/28〜</p>
+        <p class="lead">マイクラ統合版（Bedrock）の地球サーバー「麺Earth（めんあーす・Earth鯖）」。実際の地球を1/2000で再現したワールドで、国をつくり、領土を広げ、外交と経済で世界を動かす国家運営サーバーです。</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>シーズン5 稼働中 ・ 2026/11/22〜</p>
       </div>
       <div class="connect" aria-label="接続情報">
         <div class="connect-row">
@@ -417,6 +457,17 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 </header>
 
 <main>
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">麺Earthとは</p>
+        <h2>地球を1/2000にした、統合版の国家運営サーバー</h2>
+        <p>麺Earth（めんあーす）は、実際の地球を1/2000の縮尺で再現した、マインクラフト統合版（Bedrock Edition）のサーバーです。1ブロックが現実の約2kmにあたり、大陸・海・国境を歩いて回ることができます。「Earth鯖」と呼ばれるサーバーは複数ありますが、麺Earthは統合版で動く、1:2000の縮尺の国家運営サーバーです。</p>
+        <p>プレイヤーは建国して国王になったり、既存の国に加わって国民になったりできます。国どうしは同盟・友好・戦争などの関係を結び、領土（チャンク）の売買や、会社・株式・銀行を通じた経済でも競います。ゲーム機（Switch・PlayStation・Xbox）やスマホからも参加できます。</p>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="play">
     <div class="wrap">
       <div class="sec-head">
@@ -549,11 +600,17 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
           <span class="tag">国アドオン: Makecountry</span>
           <p>縮尺を1:2000に拡大。国アドオンの大きな更新のため終了。</p>
         </article>
-        <article class="season current">
+        <article class="season">
           <h3>S4 <small>1:2000</small></h3>
-          <p class="date">2026/08/28 –</p>
-          <span class="tag">稼働中 ・ 国アドオン: 麺Creator</span>
+          <p class="date">2026/08/28 – 11/14</p>
+          <span class="tag">終了 ・ 国アドオン: 麺Creator</span>
           <p>運営自作の「麺Creator」に移行。開始日に同時接続人数の最多記録を更新しました。</p>
+        </article>
+        <article class="season current">
+          <h3>S5 <small>1:2000</small></h3>
+          <p class="date">2026/11/22 –</p>
+          <span class="tag">稼働中 ・ 国アドオン: 麺Creator</span>
+          <p>S4の終了（11/14 0:00）から、11/22 0:00に開始。</p>
         </article>
       </div>
 
@@ -568,6 +625,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
         <li><time datetime="2026-08-11">2026/08/11</time><span>ログインボーナスを追加</span></li>
         <li><time datetime="2026-08-28">2026/08/28</time><span>シーズン4開始・同時接続の最多記録を更新</span></li>
         <li><time datetime="2026-08-29">2026/08/29</time><span>利用規約サイトを公開（それ以前はドキュメントで公開）</span></li>
+        <li><time datetime="2026-11-14">2026/11/14</time><span>シーズン4終了</span></li>
+        <li><time datetime="2026-11-22">2026/11/22</time><span>シーズン5開始</span></li>
       </ol>
     </div>
   </section>
@@ -623,6 +682,24 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
         </div>
         <a class="cta" href="https://discord.gg/3yN3j85PQJ" target="_blank" rel="noopener">Discordへ</a>
       </div>
+    </div>
+  </section>
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">よくある質問</p>
+        <h2>麺Earthについて</h2>
+      </div>
+      <dl class="faq">
+        <dt>麺Earthとはどんなサーバーですか？</dt>
+        <dd>実際の地球を1/2000で再現したマインクラフト統合版（Bedrock）のサーバーです。国をつくって領土を広げ、外交・戦争・経済を楽しめます。</dd>
+        <dt>サーバーアドレスとポートは？</dt>
+        <dd>アドレスは <span class="mono">men-earth.xgames.jp</span>、ポートは <span class="mono">19132</span> です。</dd>
+        <dt>スマホ・PC・Switch・PS・Xboxから参加できますか？</dt>
+        <dd>統合版（Windows・スマホ・Switch・PS・Xbox）から参加できます。Java版からは参加できません。ゲーム機からの手順は、上の「参加方法の動画」をご覧ください。</dd>
+        <dt>「Earth鯖」「めんあーす」は麺Earthのことですか？</dt>
+        <dd>はい。麺Earth（めんあーす）のことです。</dd>
+      </dl>
     </div>
   </section>
   <section class="block" id="sites">
@@ -764,7 +841,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
     { lab: "", from: "2025-12-19", to: "2026-02-14", cls: "pre" },
     { lab: "S2", from: "2026-02-14", to: "2026-05-01" },
     { lab: "S3", from: "2026-05-02", to: "2026-08-25" },
-    { lab: "S4", from: "2026-08-28", to: null, cls: "now" },
+    { lab: "S4", from: "2026-08-28", to: "2026-11-14" },
+    { lab: "S5", from: "2026-11-22", to: null, cls: "now" },
   ];
   const track = document.getElementById("tl-track");
   for (const s of segs) {
